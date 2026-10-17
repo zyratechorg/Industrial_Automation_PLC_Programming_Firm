@@ -19,6 +19,154 @@
     <script src="https://unpkg.com/lucide@latest"></script>
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Modern Capabilities Editorial Grid (index.html) */
+        #services {
+            padding: 90px 0;
+        }
+        .capabilities-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+        }
+        .capability-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: row;
+            transition: var(--transition);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+        }
+        .capability-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--secondary);
+            box-shadow: 0 12px 30px rgba(217, 119, 6, 0.15);
+        }
+        .capability-media {
+            position: relative;
+            width: 40%;
+            min-width: 170px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+        .capability-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        .capability-card:hover .capability-media img {
+            transform: scale(1.05);
+        }
+        .capability-badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            padding: 4px 9px;
+            background: rgba(11, 19, 43, 0.88);
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(251, 191, 36, 0.45);
+            border-radius: 6px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--accent);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+        [dir="rtl"] .capability-badge {
+            left: auto;
+            right: 12px;
+        }
+        .capability-body {
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            flex: 1;
+        }
+        .capability-domain {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--secondary);
+            margin-bottom: 8px;
+        }
+        .capability-domain i {
+            width: 15px;
+            height: 15px;
+        }
+        .capability-body h3 {
+            font-size: 1.22rem;
+            line-height: 1.35;
+            margin-bottom: 8px;
+            color: var(--text);
+        }
+        .capability-body p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            line-height: 1.6;
+            margin-bottom: 14px;
+        }
+        .capability-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 16px;
+        }
+        .capability-tag {
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 3px 8px;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 5px;
+            color: var(--text);
+            opacity: 0.9;
+        }
+        .capability-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--secondary);
+            transition: var(--transition);
+            margin-top: auto;
+        }
+        .capability-link:hover {
+            color: var(--secondary-dark);
+            transform: translateX(4px);
+        }
+        [dir="rtl"] .capability-link:hover {
+            transform: translateX(-4px);
+        }
+        .capability-link i {
+            width: 14px;
+            height: 14px;
+        }
+        @media (max-width: 1024px) {
+            .capabilities-grid {
+                grid-template-columns: 1fr;
+                gap: 22px;
+            }
+        }
+        @media (max-width: 640px) {
+            .capability-card {
+                flex-direction: column;
+            }
+            .capability-media {
+                width: 100%;
+                height: 200px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -33,6 +181,7 @@
             <nav class="nav-links">
                 <a href="index.html" aria-current="page">Home</a>
                 <a href="home2.html">Home 2</a>
+                <a href="about.html">About</a>
                 <a href="services.html">Services</a>
                 <a href="case-studies.html">Case Studies</a>
                 <a href="pricing.html">Integration Tiers</a>
@@ -40,11 +189,12 @@
             </nav>
 
             <div class="nav-actions">
-                <button id="theme-toggle" class="toggle-btn" title="Toggle Theme">
+                <button id="theme-toggle" class="toggle-btn" title="Toggle Theme" aria-label="Toggle Theme">
                     <i data-lucide="moon"></i>
                 </button>
-                <button id="rtl-toggle" class="btn btn-secondary"
-                    style="padding: 4px 12px; font-size: 0.8rem;">RTL</button>
+                <button id="rtl-toggle" class="toggle-btn" title="Toggle RTL/LTR" aria-label="Toggle Text Direction">
+                    <i data-lucide="align-right"></i>
+                </button>
                 <a href="contact.html" class="btn btn-primary" style="padding: 8px 16px;">Project Enquiry</a>
             </div>
             <button id="mobile-hamburger" class="hamburger"><i data-lucide="menu"></i></button>
@@ -58,6 +208,7 @@
         <div class="mobile-nav-links">
             <a href="index.html" aria-current="page">Home</a>
             <a href="home2.html">Home 2</a>
+            <a href="about.html">About</a>
             <a href="services.html">Services</a>
             <a href="case-studies.html">Case Studies</a>
             <a href="pricing.html">Integration Tiers</a>
@@ -96,26 +247,109 @@
                     <p>Core Capabilities</p>
                     <h2>Advanced Automation & Control Engineering</h2>
                 </div>
-                <div class="grid grid-responsive grid-flex">
-                    <div class="card">
-                        <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&q=80&w=800" alt="PLC Programming & Logic Architecture" class="card-img">
-                        <h3>PLC Programming & Logic Architecture</h3>
-                        <p>Certified logic design in Allen-Bradley Studio 5000, Siemens TIA Portal, Beckhoff TwinCAT, and Schneider EcoStruxure with IEC 61131-3 modular standards.</p>
+                <div class="capabilities-grid">
+                    <!-- Capability 1: PLC Programming -->
+                    <div class="capability-card">
+                        <div class="capability-media">
+                            <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&q=80&w=900" alt="PLC Programming & Logic Architecture">
+                            <span class="capability-badge">IEC 61131-3</span>
+                        </div>
+                        <div class="capability-body">
+                            <div class="capability-domain">
+                                <i data-lucide="cpu"></i>
+                                <span>Logic Architecture</span>
+                            </div>
+                            <h3>PLC Programming & Logic Architecture</h3>
+                            <p>Certified logic design in Allen-Bradley Studio 5000, Siemens TIA Portal, Beckhoff TwinCAT, and Schneider EcoStruxure with IEC 61131-3 modular standards.</p>
+                            <div class="capability-tags">
+                                <span class="capability-tag">Studio 5000</span>
+                                <span class="capability-tag">Siemens S7-1500</span>
+                                <span class="capability-tag">TwinCAT 3</span>
+                                <span class="capability-tag">SIL-3 Safety</span>
+                            </div>
+                            <a href="services.html" class="capability-link">
+                                <span>Explore PLC Services</span>
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
                     </div>
-                    <div class="card">
-                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800" alt="SCADA & HMI Visualization" class="card-img">
-                        <h3>SCADA & Plant Telemetry Systems</h3>
-                        <p>Enterprise visualization on Inductive Automation Ignition, AVEVA Wonderware, FactoryTalk View, and WinCC with real-time analytics and SQL database historization.</p>
+
+                    <!-- Capability 2: SCADA & Telemetry -->
+                    <div class="capability-card">
+                        <div class="capability-media">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=900" alt="SCADA & Plant Telemetry Systems">
+                            <span class="capability-badge">Ignition & MQTT</span>
+                        </div>
+                        <div class="capability-body">
+                            <div class="capability-domain">
+                                <i data-lucide="activity"></i>
+                                <span>Enterprise Telemetry</span>
+                            </div>
+                            <h3>SCADA & Plant Telemetry Systems</h3>
+                            <p>Enterprise visualization on Inductive Automation Ignition, AVEVA Wonderware, FactoryTalk View, and WinCC with real-time analytics and SQL database historization.</p>
+                            <div class="capability-tags">
+                                <span class="capability-tag">Ignition Gold</span>
+                                <span class="capability-tag">AVEVA System Platform</span>
+                                <span class="capability-tag">MQTT Sparkplug B</span>
+                                <span class="capability-tag">OPC UA</span>
+                            </div>
+                            <a href="services.html" class="capability-link">
+                                <span>Explore SCADA Telemetry</span>
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
                     </div>
-                    <div class="card">
-                        <img src="https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&q=80&w=800" alt="Robotics & Motion Integration" class="card-img">
-                        <h3>Robotics & Motion Control Integration</h3>
-                        <p>Seamless kinematics programming for Fanuc, ABB, KUKA, and Yaskawa robotic arms, multi-axis servo synchronization, and Cognex machine vision guidance.</p>
+
+                    <!-- Capability 3: Robotics & Motion -->
+                    <div class="capability-card">
+                        <div class="capability-media">
+                            <img src="https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&q=80&w=900" alt="Robotics & Motion Control Integration">
+                            <span class="capability-badge">Multi-Axis Servo</span>
+                        </div>
+                        <div class="capability-body">
+                            <div class="capability-domain">
+                                <i data-lucide="bot"></i>
+                                <span>Robotics & Vision</span>
+                            </div>
+                            <h3>Robotics & Motion Control Integration</h3>
+                            <p>Seamless kinematics programming for Fanuc, ABB, KUKA, and Yaskawa robotic arms, multi-axis servo synchronization, and Cognex machine vision guidance.</p>
+                            <div class="capability-tags">
+                                <span class="capability-tag">Fanuc & KUKA</span>
+                                <span class="capability-tag">ABB RobotStudio</span>
+                                <span class="capability-tag">Cognex 3D Vision</span>
+                                <span class="capability-tag">CIP Safety</span>
+                            </div>
+                            <a href="services.html" class="capability-link">
+                                <span>Explore Robotics Systems</span>
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
                     </div>
-                    <div class="card">
-                        <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&q=80&w=800" alt="Control Panel Design & Commissioning" class="card-img">
-                        <h3>UL 508A Control Panels & Commissioning</h3>
-                        <p>Full CAD schematic design, custom UL 508A panel fabrication, factory acceptance testing (FAT), site acceptance testing (SAT), and 24/7 on-site commissioning.</p>
+
+                    <!-- Capability 4: UL 508A Panels -->
+                    <div class="capability-card">
+                        <div class="capability-media">
+                            <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&q=80&w=900" alt="UL 508A Control Panels & Commissioning">
+                            <span class="capability-badge">UL 508A / FAT</span>
+                        </div>
+                        <div class="capability-body">
+                            <div class="capability-domain">
+                                <i data-lucide="shield-check"></i>
+                                <span>Certified Hardware</span>
+                            </div>
+                            <h3>UL 508A Control Panels & Commissioning</h3>
+                            <p>Full CAD schematic design, custom UL 508A panel fabrication, factory acceptance testing (FAT), site acceptance testing (SAT), and 24/7 on-site commissioning.</p>
+                            <div class="capability-tags">
+                                <span class="capability-tag">UL 508A Enclosures</span>
+                                <span class="capability-tag">EPLAN Schematics</span>
+                                <span class="capability-tag">Digital Twin FAT</span>
+                                <span class="capability-tag">24/7 Turnkey</span>
+                            </div>
+                            <a href="services.html" class="capability-link">
+                                <span>Explore Panel Fabrication</span>
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>

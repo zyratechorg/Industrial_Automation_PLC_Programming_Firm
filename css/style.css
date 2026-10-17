@@ -332,19 +332,38 @@ body.auth-body {
 }
 
 .toggle-btn {
-    background: transparent;
-    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: var(--card);
+    border: 1px solid var(--border);
     cursor: pointer;
     color: var(--text);
-    font-size: 1.25rem;
-    display: flex;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
     transition: var(--transition);
+    padding: 0;
+    flex-shrink: 0;
 }
 
 .toggle-btn:hover {
+    border-color: var(--secondary);
     color: var(--secondary);
+    background: rgba(217, 119, 6, 0.08);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(217, 119, 6, 0.2);
+}
+
+.toggle-btn:active {
+    transform: translateY(0);
+}
+
+.toggle-btn i,
+.toggle-btn svg {
+    width: 20px;
+    height: 20px;
+    stroke-width: 2px;
 }
 
 /* --- MOBILE MENU --- */

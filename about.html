@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | AUTOMA - Industrial Automation & PLC Engineering Firm</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="alternate icon" type="image/png" href="images/favicon.png">
+    <meta name="description"
+        content="Learn about AUTOMA, a premier industrial automation and mission-critical PLC engineering firm delivering deterministic control architectures, robotics, and SCADA systems.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@700&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i data-lucide="cpu" style="color: var(--secondary);"></i>
+                <span>AUTOMA</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="home2.html">Home 2</a>
+                <a href="about.html" aria-current="page">About</a>
+                <a href="services.html">Services</a>
+                <a href="case-studies.html">Case Studies</a>
+                <a href="pricing.html">Integration Tiers</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="toggle-btn" title="Toggle Theme" aria-label="Toggle Theme">
+                    <i data-lucide="moon"></i>
+                </button>
+                <button id="rtl-toggle" class="toggle-btn" title="Toggle RTL/LTR" aria-label="Toggle Text Direction">
+                    <i data-lucide="align-right"></i>
+                </button>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 16px;">Project Enquiry</a>
+            </div>
+            <button id="mobile-hamburger" class="hamburger" aria-label="Open Navigation Menu"><i data-lucide="menu"></i></button>
+        </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION -->
+    <div id="mobile-nav-overlay" class="mobile-nav-overlay"></div>
+    <div id="mobile-nav" class="mobile-nav">
+        <button id="mobile-close" class="mobile-close" aria-label="Close Navigation Menu"><i data-lucide="x"></i></button>
+        <div class="mobile-nav-links">
+            <a href="index.html">Home</a>
+            <a href="home2.html">Home 2</a>
+            <a href="about.html" aria-current="page">About</a>
+            <a href="services.html">Services</a>
+            <a href="case-studies.html">Case Studies</a>
+            <a href="pricing.html">Integration Tiers</a>
+            <a href="contact.html">Contact</a>
+            <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 0; padding-bottom: 4px;">
+                <a href="contact.html" class="btn btn-primary">Project Enquiry</a>
+            </div>
+            <div style="display: flex; gap: 10px; margin-top: 35px;">
+                <button id="mobile-theme-toggle" class="btn btn-secondary"
+                    style="flex: 1; display: flex; justify-content: center; align-items: center; padding: 10px; border-radius: 8px;"
+                    title="Toggle Theme" aria-label="Toggle Theme">
+                    <i data-lucide="moon"></i>
+                </button>
+                <button id="mobile-rtl-toggle" class="btn btn-secondary"
+                    style="margin-top: 0; flex: 1; padding: 10px; font-size: 0.8rem;"
+                    title="Toggle Text Direction" aria-label="Toggle Text Direction">RTL</button>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- HERO BANNER -->
+        <section class="hero"
+            style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7g1o-YKOrgwlXQPEmnAdFs2KdC7vmNsXitM-yxXq-OQ&s=10');">
+            <div class="hero-overlay"></div>
+            <div class="hero-content fade-in">
+                <span style="display: inline-block; padding: 6px 14px; background: rgba(217, 119, 6, 0.2); border: 1px solid var(--secondary); border-radius: 20px; font-size: 0.85rem; font-weight: 600; color: var(--accent); margin-bottom: 16px; letter-spacing: 1px; text-transform: uppercase;">Engineering Excellence</span>
+                <h1>Architecting Mission-Critical Industrial Automation</h1>
+                <p>AUTOMA is a specialized control systems engineering firm delivering deterministic PLC software, enterprise SCADA telemetry, and advanced robotics integration for continuous manufacturing infrastructure.</p>
+                <div class="hero-btns">
+                    <a href="services.html" class="btn btn-primary">Explore Capabilities</a>
+                    <a href="contact.html" class="btn btn-secondary" style="color: #FFFFFF; border-color: #FFFFFF;">Consult an Engineer</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 1: ABOUT OUR COMPANY -->
+        <section class="reveal" data-animation="fade-up" style="padding: 90px 0;">
+            <div class="container grid grid-responsive" style="align-items: center; gap: 48px;">
+                <div class="mobile-center-text">
+                    <span style="color: var(--secondary); font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1.5px;">About Our Company</span>
+                    <h2 style="font-size: 2.3rem; margin: 12px 0 20px 0; line-height: 1.25;">Engineering Roots Dedicated to Manufacturing Continuity</h2>
+                    <p style="opacity: 0.85; font-size: 1.05rem; line-height: 1.8; margin-bottom: 16px;">
+                        Founded by veteran control systems engineers, AUTOMA was built to bridge the gap between heavy industrial machinery and modern deterministic software architecture. We partner with plant managers, process engineers, and OEMs who require absolute determinism, zero unplanned downtime, and rigorous compliance across continuous processes.
+                    </p>
+                    <p style="opacity: 0.8; font-size: 1rem; line-height: 1.8; margin-bottom: 24px;">
+                        Our multidisciplinary team engineers solutions across chemical processing, automotive assembly, food and beverage packaging, water/wastewater utilities, and pharmaceutical manufacturing. Every project we undertake is guided by three enduring core values:
+                    </p>
+                    <div style="display: flex; flex-direction: column; gap: 14px;">
+                        <div style="display: flex; gap: 14px; align-items: flex-start;">
+                            <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(217, 119, 6, 0.12); color: var(--secondary); display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">
+                                <i data-lucide="shield-check" style="width: 20px; height: 20px;"></i>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 1.05rem; margin-bottom: 4px;">Engineering Rigor & Determinism</h4>
+                                <p style="font-size: 0.92rem; opacity: 0.75; line-height: 1.6;">Standardized code bases built strictly to IEC 61131-3 with audited safety routines compliant with ISO 13849 and IEC 61508.</p>
+                            </div>
+                        </div>
+                        <div style="display: flex; gap: 14px; align-items: flex-start;">
+                            <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(217, 119, 6, 0.12); color: var(--secondary); display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">
+                                <i data-lucide="layers" style="width: 20px; height: 20px;"></i>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 1.05rem; margin-bottom: 4px;">Modular & Scalable Architecture</h4>
+                                <p style="font-size: 0.92rem; opacity: 0.75; line-height: 1.6;">User-defined data types (UDTs), standardized Add-On Instructions (AOIs), and decoupled fieldbus networks that evolve with your plant.</p>
+                            </div>
+                        </div>
+                        <div style="display: flex; gap: 14px; align-items: flex-start;">
+                            <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(217, 119, 6, 0.12); color: var(--secondary); display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">
+                                <i data-lucide="handshake" style="width: 20px; height: 20px;"></i>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 1.05rem; margin-bottom: 4px;">Uncompromised Ownership & Transparency</h4>
+                                <p style="font-size: 0.92rem; opacity: 0.75; line-height: 1.6;">Clients receive 100% unlocked source code, clear electrical schematics, and detailed documentation with zero proprietary lock-in.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="card card-exception" style="padding: 32px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; position: relative;">
+                        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=1200"
+                            alt="Industrial automation and control cabinet testing"
+                            style="width: 100%; height: 280px; object-fit: cover; border-radius: 12px; margin-bottom: 24px;">
+                        <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 12px;">
+                            <i data-lucide="award" style="color: var(--secondary); width: 28px; height: 28px; flex-shrink: 0;"></i>
+                            <h3 style="font-size: 1.25rem;">Certified Quality Standards</h3>
+                        </div>
+                        <p style="font-size: 0.95rem; opacity: 0.8; line-height: 1.7; margin-bottom: 18px;">
+                            Our engineering practices adhere to UL 508A panel construction specifications, NFPA 70/79 electrical safety, and TÜV Functional Safety certification requirements across every installation.
+                        </p>
+                        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                            <span style="font-size: 0.8rem; padding: 4px 10px; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; font-weight: 600;">UL 508A Certified</span>
+                            <span style="font-size: 0.8rem; padding: 4px 10px; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; font-weight: 600;">IEC 61131-3</span>
+                            <span style="font-size: 0.8rem; padding: 4px 10px; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; font-weight: 600;">ISO 13849 PL-e</span>
+                            <span style="font-size: 0.8rem; padding: 4px 10px; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; font-weight: 600;">TÜV Functional Safety</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: OUR MISSION & VISION -->
+        <section class="reveal" data-animation="fade-up" style="padding: 90px 0; background: var(--card); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+            <div class="container">
+                <div style="text-align: center; max-width: 760px; margin: 0 auto 50px auto;">
+                    <span style="color: var(--secondary); font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1.5px;">Direction & Purpose</span>
+                    <h2 style="font-size: 2.3rem; margin: 12px 0 16px 0;">Our Mission & Vision</h2>
+                    <p style="opacity: 0.8; font-size: 1.05rem; line-height: 1.7;">Defining the standard for industrial operational integrity and long-term automation partnership.</p>
+                </div>
+
+                <div class="grid grid-responsive" style="gap: 30px;">
+                    <!-- Mission Card -->
+                    <div class="card card-exception" style="padding: 40px 32px; background: var(--bg); border: 1px solid var(--border); border-radius: 16px; align-items: flex-start; text-align: left;">
+                        <div style="width: 52px; height: 52px; border-radius: 12px; background: rgba(217, 119, 6, 0.12); color: var(--secondary); display: flex; align-items: center; justify-content: center; margin-bottom: 22px;">
+                            <i data-lucide="target" style="width: 28px; height: 28px;"></i>
+                        </div>
+                        <h3 style="font-size: 1.5rem; margin-bottom: 14px;">Our Mission</h3>
+                        <p style="opacity: 0.85; font-size: 1rem; line-height: 1.75; margin-bottom: 24px;">
+                            To engineer resilient, human-centered, and deterministic industrial automation solutions that empower manufacturers to achieve peak operational throughput, uncompromising workplace safety, and dependable longevity.
+                        </p>
+                        <div style="display: flex; flex-direction: column; gap: 12px; width: 100%;">
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                <i data-lucide="check-circle-2" style="color: var(--secondary); width: 18px; height: 18px; flex-shrink: 0;"></i>
+                                <span style="font-size: 0.95rem; opacity: 0.9;">Architecting fail-safe control logic that guarantees predictable cycle times</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                <i data-lucide="check-circle-2" style="color: var(--secondary); width: 18px; height: 18px; flex-shrink: 0;"></i>
+                                <span style="font-size: 0.95rem; opacity: 0.9;">Extensive factory simulation (FAT) to ensure day-one startup success</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                <i data-lucide="check-circle-2" style="color: var(--secondary); width: 18px; height: 18px; flex-shrink: 0;"></i>
+                                <span style="font-size: 0.95rem; opacity: 0.9;">Complete client empowerment through unencumbered code handover</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vision Card -->
+                    <div class="card card-exception" style="padding: 40px 32px; background: var(--bg); border: 1px solid var(--border); border-radius: 16px; align-items: flex-start; text-align: left;">
+                        <div style="width: 52px; height: 52px; border-radius: 12px; background: rgba(217, 119, 6, 0.12); color: var(--secondary); display: flex; align-items: center; justify-content: center; margin-bottom: 22px;">
+                            <i data-lucide="compass" style="width: 28px; height: 28px;"></i>
+                        </div>
+                        <h3 style="font-size: 1.5rem; margin-bottom: 14px;">Our Long-Term Vision</h3>
+                        <p style="opacity: 0.85; font-size: 1rem; line-height: 1.75; margin-bottom: 24px;">
+                            To be the premier global engineering firm trusted to automate mission-critical industries, pioneering the seamless convergence of operational control and enterprise data intelligence without proprietary constraints.
+                        </p>
+                        <div style="display: flex; flex-direction: column; gap: 12px; width: 100%;">
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                <i data-lucide="check-circle-2" style="color: var(--secondary); width: 18px; height: 18px; flex-shrink: 0;"></i>
+                                <span style="font-size: 0.95rem; opacity: 0.9;">Advancing vendor-neutral architectures that protect client capital investments</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                <i data-lucide="check-circle-2" style="color: var(--secondary); width: 18px; height: 18px; flex-shrink: 0;"></i>
+                                <span style="font-size: 0.95rem; opacity: 0.9;">Enabling sustainable manufacturing via energy-optimized machine cycles</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                <i data-lucide="check-circle-2" style="color: var(--secondary); width: 18px; height: 18px; flex-shrink: 0;"></i>
+                                <span style="font-size: 0.95rem; opacity: 0.9;">Building decades-long client partnerships founded on engineering integrity</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: WHAT MAKES US DIFFERENT -->
+        <section class="reveal" data-animation="fade-up" style="padding: 90px 0;">
+            <div class="container">
+                <div style="text-align: center; max-width: 760px; margin: 0 auto 50px auto;">
+                    <span style="color: var(--secondary); font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1.5px;">Distinctive Strengths</span>
+                    <h2 style="font-size: 2.3rem; margin: 12px 0 16px 0;">What Makes Us Different</h2>
+                    <p style="opacity: 0.8; font-size: 1.05rem; line-height: 1.7;">We combine disciplined software development principles with relentless shop-floor commissioning experience.</p>
+                </div>
+
+                <div class="grid grid-flex" style="gap: 24px;">
+                    <div class="card card-exception" style="padding: 30px; text-align: left; align-items: flex-start; justify-content: flex-start;">
+                        <div style="width: 44px; height: 44px; border-radius: 10px; background: rgba(217, 119, 6, 0.12); color: var(--secondary); display: flex; align-items: center; justify-content: center; margin-bottom: 18px;">
+                            <i data-lucide="cpu" style="width: 24px; height: 24px;"></i>
+                        </div>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 10px;">Vendor-Neutral Platform Mastery</h4>
+                        <p style="font-size: 0.92rem; opacity: 0.8; line-height: 1.65;">
+                            Certified across Rockwell Automation (ControlLogix, Studio 5000), Siemens (TIA Portal, S7-1500), Beckhoff TwinCAT, Omron, and Mitsubishi. We configure the ideal hardware platform suited to your facility rather than pushing a single vendor.
+                        </p>
+                    </div>
+
+                    <div class="card card-exception" style="padding: 30px; text-align: left; align-items: flex-start; justify-content: flex-start;">
+                        <div style="width: 44px; height: 44px; border-radius: 10px; background: rgba(217, 119, 6, 0.12); color: var(--secondary); display: flex; align-items: center; justify-content: center; margin-bottom: 18px;">
+                            <i data-lucide="shield-alert" style="width: 24px; height: 24px;"></i>
+                        </div>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 10px;">Integrated Safety & SIL Architecture</h4>
+                        <p style="font-size: 0.92rem; opacity: 0.8; line-height: 1.65;">
+                            Our certified safety engineers implement GuardLogix, Safety Integrated F-CPUs, and light curtain/e-stop zones with formal SISTEMA validation reports, ensuring compliance with OSHA and ISO 13849 machinery directives.
+                        </p>
+                    </div>
+
+                    <div class="card card-exception" style="padding: 30px; text-align: left; align-items: flex-start; justify-content: flex-start;">
+                        <div style="width: 44px; height: 44px; border-radius: 10px; background: rgba(217, 119, 6, 0.12); color: var(--secondary); display: flex; align-items: center; justify-content: center; margin-bottom: 18px;">
+                            <i data-lucide="activity" style="width: 24px; height: 24px;"></i>
+                        </div>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 10px;">Simulation & Digital Twin FAT</h4>
+                        <p style="font-size: 0.92rem; opacity: 0.8; line-height: 1.65;">
+                            Before deploying code onto live equipment, our team simulates sequences, interlocks, and emergency scenarios inside simulated PLC racks and digital twin emulation suites, saving days of physical startup time.
+                        </p>
+                    </div>
+
+                    <div class="card card-exception" style="padding: 30px; text-align: left; align-items: flex-start; justify-content: flex-start;">
+                        <div style="width: 44px; height: 44px; border-radius: 10px; background: rgba(217, 119, 6, 0.12); color: var(--secondary); display: flex; align-items: center; justify-content: center; margin-bottom: 18px;">
+                            <i data-lucide="network" style="width: 24px; height: 24px;"></i>
+                        </div>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 10px;">Open Enterprise SCADA Integration</h4>
+                        <p style="font-size: 0.92rem; opacity: 0.8; line-height: 1.65;">
+                            Premier Ignition SCADA and AVEVA system architecture. We bridge OT shop floor data directly to corporate ERP/MES through industrial MQTT Sparkplug B and secure OPC UA pipelines with sub-second responsiveness.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: WHY CHOOSE US -->
+        <section class="reveal" data-animation="fade-up" style="padding: 90px 0; background: var(--card); border-top: 1px solid var(--border);">
+            <div class="container">
+                <div style="text-align: center; max-width: 760px; margin: 0 auto 50px auto;">
+                    <span style="color: var(--secondary); font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1.5px;">Client Benefits</span>
+                    <h2 style="font-size: 2.3rem; margin: 12px 0 16px 0;">Why Choose Us</h2>
+                    <p style="opacity: 0.8; font-size: 1.05rem; line-height: 1.7;">Concrete advantages that protect your manufacturing schedule, plant budget, and equipment uptime.</p>
+                </div>
+
+                <div class="grid grid-responsive" style="gap: 28px; margin-bottom: 48px;">
+                    <div style="display: flex; gap: 18px; align-items: flex-start; padding: 24px; background: var(--bg); border: 1px solid var(--border); border-radius: 12px;">
+                        <div style="width: 40px; height: 40px; border-radius: 10px; background: rgba(217, 119, 6, 0.12); color: var(--secondary); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                            <i data-lucide="clock" style="width: 22px; height: 22px;"></i>
+                        </div>
+                        <div>
+                            <h4 style="font-size: 1.15rem; margin-bottom: 6px;">Zero Unplanned Plant Downtime</h4>
+                            <p style="font-size: 0.92rem; opacity: 0.8; line-height: 1.65;">
+                                Redundant network rings, hot-standby PLC CPU failovers, and robust exception handling ensure continuous production even during unexpected field device faults.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 18px; align-items: flex-start; padding: 24px; background: var(--bg); border: 1px solid var(--border); border-radius: 12px;">
+                        <div style="width: 40px; height: 40px; border-radius: 10px; background: rgba(217, 119, 6, 0.12); color: var(--secondary); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                            <i data-lucide="file-code" style="width: 22px; height: 22px;"></i>
+                        </div>
+                        <div>
+                            <h4 style="font-size: 1.15rem; margin-bottom: 6px;">Documented, Maintainable Code</h4>
+                            <p style="font-size: 0.92rem; opacity: 0.8; line-height: 1.65;">
+                                Every line of structured text and ladder rung includes clear engineering annotations. Your in-house technicians can diagnose, troubleshoot, and modify code with ease.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 18px; align-items: flex-start; padding: 24px; background: var(--bg); border: 1px solid var(--border); border-radius: 12px;">
+                        <div style="width: 40px; height: 40px; border-radius: 10px; background: rgba(217, 119, 6, 0.12); color: var(--secondary); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                            <i data-lucide="check-square" style="width: 22px; height: 22px;"></i>
+                        </div>
+                        <div>
+                            <h4 style="font-size: 1.15rem; margin-bottom: 6px;">Turnkey Hardware & Software Integration</h4>
+                            <p style="font-size: 0.92rem; opacity: 0.8; line-height: 1.65;">
+                                We manage the full lifecycle: from electrical panel schematic design and UL 508A enclosure fabrication to on-site IO checkout, commissioning, and training.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 18px; align-items: flex-start; padding: 24px; background: var(--bg); border: 1px solid var(--border); border-radius: 12px;">
+                        <div style="width: 40px; height: 40px; border-radius: 10px; background: rgba(217, 119, 6, 0.12); color: var(--secondary); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                            <i data-lucide="headphones" style="width: 22px; height: 22px;"></i>
+                        </div>
+                        <div>
+                            <h4 style="font-size: 1.15rem; margin-bottom: 6px;">Direct Senior Engineer Access</h4>
+                            <p style="font-size: 0.92rem; opacity: 0.8; line-height: 1.65;">
+                                No account management delays. You collaborate directly with experienced automation specialists who possess deep understanding of your production line.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action Card -->
+                <div style="padding: 40px; background: var(--bg); border: 1px solid var(--border); border-radius: 16px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px;">
+                    <div>
+                        <h3 style="font-size: 1.5rem; margin-bottom: 8px;">Ready to discuss your automation roadmap?</h3>
+                        <p style="opacity: 0.8; font-size: 1rem; max-width: 600px;">Connect with an AUTOMA systems engineer to review your control architecture, upgrade legacy PLCs, or plan a new turnkey installation.</p>
+                    </div>
+                    <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+                        <a href="contact.html" class="btn btn-primary">Schedule Engineering Review</a>
+                        <a href="pricing.html" class="btn btn-secondary">View Integration Tiers</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- BACK TO TOP -->
+    <button id="back-to-top" class="back-to-top" title="Back to Top" aria-label="Back to Top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="logo footer-logo" style="margin-bottom: 20px;">
+                        <i data-lucide="cpu" style="color: var(--secondary);"></i>
+                        <span>AUTOMA</span>
+                    </a>
+                    <p style="opacity: 0.7; margin-bottom: 20px;">Turnkey industrial automation, mission-critical PLC
+                        programming, enterprise SCADA telemetry, and robotics integration for global manufacturing.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Facebook"><img src="https://cdn.simpleicons.org/facebook" alt="Facebook"></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><img src="https://cdn.simpleicons.org/instagram" alt="Instagram"></a>
+                        <a href="#" class="social-link" aria-label="X"><img src="https://cdn.simpleicons.org/x" alt="X"></a>
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i data-lucide="linkedin" style="color: var(--footer-text);"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Capabilities</h4>
+                    <ul style="margin-top: 20px; opacity: 0.7;">
+                        <li style="margin-bottom: 10px;"><a href="services.html">PLC Programming</a></li>
+                        <li style="margin-bottom: 10px;"><a href="services.html">SCADA & Telemetry</a></li>
+                        <li style="margin-bottom: 10px;"><a href="services.html">Robotics Integration</a></li>
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Standards & Compliance</h4>
+                    <ul style="margin-top: 20px; opacity: 0.7;">
+                        <li style="margin-bottom: 10px;"><a href="#">UL 508A Certified</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#">IEC 61131-3 & IEC 61508</a></li>
+                        <li><a href="#">ISO 13849 Safety Standards</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Automation Technical Brief</h4>
+                    <p style="margin-top: 20px; opacity: 0.7; font-size: 0.9rem; margin-bottom: 20px;">Receive
+                        engineering whitepapers, SCADA architecture guides, and PLC optimization strategies.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Engineering work email" required aria-label="Work email">
+                        <button type="submit" class="btn btn-primary" title="Subscribe" aria-label="Subscribe">
+                            <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AUTOMA. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

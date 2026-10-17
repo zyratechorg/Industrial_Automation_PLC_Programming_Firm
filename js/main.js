@@ -40,17 +40,38 @@ window.toggleMenu = function (show) {
         });
 
         // 2. Theme Management
-        const themeBtns = document.querySelectorAll('#theme-toggle, #mobile-theme-toggle');
         const savedTheme = localStorage.getItem('theme') || 'light';
+        document.documentElement.setAttribute('data-theme', savedTheme);
         document.body.setAttribute('data-theme', savedTheme);
 
+        const syncThemeButtons = (theme) => {
+            const isDark = theme === 'dark';
+            const iconName = isDark ? 'sun' : 'moon';
+            const titleText = isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode';
+            document.querySelectorAll('#theme-toggle').forEach(b => {
+                b.innerHTML = `<i data-lucide="${iconName}"></i>`;
+                b.title = titleText;
+                b.setAttribute('aria-label', titleText);
+            });
+            document.querySelectorAll('#mobile-theme-toggle').forEach(b => {
+                b.innerHTML = `<i data-lucide="${iconName}"></i>`;
+                b.title = titleText;
+                b.setAttribute('aria-label', titleText);
+            });
+            if (window.lucide) lucide.createIcons();
+        };
+        syncThemeButtons(savedTheme);
+
+        const themeBtns = document.querySelectorAll('#theme-toggle, #mobile-theme-toggle');
         if (themeBtns.length) {
             themeBtns.forEach((themeBtn) => {
                 themeBtn.onclick = () => {
-                    const current = document.body.getAttribute('data-theme');
-                    const next = current === 'light' ? 'dark' : 'light';
+                    const current = document.documentElement.getAttribute('data-theme') || document.body.getAttribute('data-theme') || 'light';
+                    const next = current === 'dark' ? 'light' : 'dark';
+                    document.documentElement.setAttribute('data-theme', next);
                     document.body.setAttribute('data-theme', next);
                     localStorage.setItem('theme', next);
+                    syncThemeButtons(next);
                 };
             });
         }
@@ -60,9 +81,23 @@ window.toggleMenu = function (show) {
         document.documentElement.dir = savedDir;
         
         const syncRTLButtons = (isCurrentlyRTL) => {
-            document.querySelectorAll('#rtl-toggle, #mobile-rtl-toggle').forEach(b => {
-                b.textContent = isCurrentlyRTL ? 'LTR' : 'RTL';
+            const iconName = isCurrentlyRTL ? 'align-left' : 'align-right';
+            const titleText = isCurrentlyRTL ? 'Switch to LTR (Left to Right)' : 'Switch to RTL (Right to Left)';
+            document.querySelectorAll('#rtl-toggle').forEach(b => {
+                b.innerHTML = `<i data-lucide="${iconName}"></i>`;
+                b.title = titleText;
+                b.setAttribute('aria-label', titleText);
             });
+            document.querySelectorAll('#mobile-rtl-toggle').forEach(b => {
+                b.innerHTML = `<i data-lucide="${iconName}"></i> <span>${isCurrentlyRTL ? 'LTR' : 'RTL'}</span>`;
+                b.title = titleText;
+                b.setAttribute('aria-label', titleText);
+                b.style.display = 'flex';
+                b.style.alignItems = 'center';
+                b.style.justifyContent = 'center';
+                b.style.gap = '8px';
+            });
+            if (window.lucide) lucide.createIcons();
         };
         syncRTLButtons(savedDir === 'rtl');
 
